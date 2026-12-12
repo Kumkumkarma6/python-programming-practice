@@ -26,6 +26,3 @@ The purpose of this repository is to improve my Python programming skills, stren
 
 - Python
 
-## Author
-
-Kumkum Karma

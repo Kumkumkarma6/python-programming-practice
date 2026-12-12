@@ -1,0 +1,9 @@
+cost=1600
+park_length= 20
+rate= 25
+perimeter=cost/rate
+#print(f"perimeter = {perimeter}")
+bridth = perimeter/2 - park_length
+#print(f"bridth = {bridth}")
+area = park_length * bridth
+print(f"area = {area}")
